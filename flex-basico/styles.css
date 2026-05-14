@@ -1,0 +1,37 @@
+/*estilos globales*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    color: rgb(0, 0, 0);
+    
+}
+
+
+h1{
+    font-size: 24px;
+}
+
+.container{
+    display:flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-evenly ;
+    margin: 20px;
+    width: 80%;
+    height: 80%;
+    border: black solid 3px;
+}
+
+.item{
+    display: block;
+    width: 200px;
+    height: 100px;
+    background-color: #3498db;
+    border: black solid 1px;
+}
